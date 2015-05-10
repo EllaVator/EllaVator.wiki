@@ -115,6 +115,19 @@ Features: We use the term information state to mean, roughly, the information st
 
 
 
-# [InproTK](http://inprotk.sourceforge.net/)
+### InproTK
+**Description:** an Incremental Spoken Dialogue Processing Toolkit, that is, a toolkit to help you build dialogue systems that listen and talk incrementally, allowing for advanced interactional behaviour.
+
+**License:** GPL
+
+**Language:** Java, Perl, Python
+
+**Last update:** 2015
+
+**Documentation:** http://inprotk.sourceforge.net/javadoc/
+
+**Url:** http://www.dsg-bielefeld.de/dsg_wp/intro-to-inprotk/
+
+**Developer:** University of Potsdam
 
 # [Rivr](http://rivr.nuecho.com/)
