@@ -130,4 +130,17 @@ Features: We use the term information state to mean, roughly, the information st
 
 **Developer:** University of Potsdam
 
-# [Rivr](http://rivr.nuecho.com/)
+### Rivr
+**Description:** a lightweight open-source dialogue engine enabling Java developers to easily create enterprise-grade VoiceXML applications. Support for all VoiceXML primitives including DTMF, speech rec, TTS, recordings, subdialogs, objects, scripts, transfers. 
+
+**License:** Apache 2
+
+**Language:** Java
+
+**Last update:** 2015
+
+**Documentation:** https://github.com/nuecho/rivr/#overview
+
+**Url:** http://rivr.nuecho.com
+
+Developer:
