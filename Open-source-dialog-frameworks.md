@@ -143,4 +143,4 @@ Features: We use the term information state to mean, roughly, the information st
 
 **Url:** http://rivr.nuecho.com
 
-Developer:
+**Developer:** http://rivr.nuecho.com/contact/
