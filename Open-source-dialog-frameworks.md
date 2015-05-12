@@ -1,3 +1,20 @@
+### jVoiceXML
+**Description:** A dialogue management platform aimed at managing telephone dialogues.  jVoiceXML is designed for creating audio dialogs that feature synthesized speech, digitized audio, recognition of spoken and DTMF key input, recording of spoken input, telephony, and mixed initiative conversations. It looks like the system is meant to run end to end (with ASR and TTS integrated into the platform) but apparently also offers an option to just run dialogue management with text input and output.  Grammars must be written to specify desired dialogue behavior.
+
+**License:**  GNU Library or "Lesser" GPL (LGPL)
+
+**Language:** Java
+
+**Last update:** 2012
+
+**Documentation:** http://jvoicexml.sourceforge.net/downloads.html
+
+**Url:** http://jvoicexml.sourceforge.net/
+
+**Developers:** http://jvoicexml.sourceforge.net/contact.html
+
+
+
 ### RavenClaw
 **Description:** a dialog management framework for task-oriented spoken dialog systems. RavenClaw enforces a clear separation between the domain-specific and the domain-independent aspects of the dialog control logic. Part of Olympus framework. It supports dialog error-handling, timing and turn-taking, as well as support for universal dialog mechanisms.
 
