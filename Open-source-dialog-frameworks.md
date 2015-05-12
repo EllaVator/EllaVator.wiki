@@ -129,7 +129,7 @@ Features: We use the term information state to mean, roughly, the information st
 **Url:** http://www.iristk.net/index.html
 
 **Developer:** http://www.speech.kth.se/~gabriel/
-
+_I(Kata) will take this._
 
 
 ### InproTK
