@@ -130,6 +130,8 @@ Features: We use the term information state to mean, roughly, the information st
 
 **Developer:** http://www.speech.kth.se/~gabriel/
 
+_Patrick and Christine can present this on if no one objects???_
+
 
 
 ### InproTK
