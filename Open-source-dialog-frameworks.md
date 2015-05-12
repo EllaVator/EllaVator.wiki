@@ -13,7 +13,7 @@
 
 **Developers:** http://jvoicexml.sourceforge.net/contact.html
 
-
+_Patrick and Christine can present this on if no one objects???_
 
 ### RavenClaw
 **Description:** a dialog management framework for task-oriented spoken dialog systems. RavenClaw enforces a clear separation between the domain-specific and the domain-independent aspects of the dialog control logic. Part of Olympus framework. It supports dialog error-handling, timing and turn-taking, as well as support for universal dialog mechanisms.
@@ -129,8 +129,6 @@ Features: We use the term information state to mean, roughly, the information st
 **Url:** http://www.iristk.net/index.html
 
 **Developer:** http://www.speech.kth.se/~gabriel/
-
-_Patrick and Christine can present this on if no one objects???_
 
 
 
