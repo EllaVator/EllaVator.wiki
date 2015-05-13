@@ -1,3 +1,18 @@
+### Jindigo
+**Description:** An incremental dialog system process its input and output word-by-word instead of utterance-by-utterance. This allows, among other things, a more natural, rapid turn-taking.
+
+**License:** 
+
+**Language:** Java
+
+**Last update:** 2013
+
+**Documentation:** http://www.speech.kth.se/jindigo/javadoc/
+
+**Url:** http://www.speech.kth.se/jindigo/
+
+**Developers:** Department of Speech Music and Hearing, KTH.
+
 ### jVoiceXML
 **Description:** A dialogue management platform aimed at managing telephone dialogues.  jVoiceXML is designed for creating audio dialogs that feature synthesized speech, digitized audio, recognition of spoken and DTMF key input, recording of spoken input, telephony, and mixed initiative conversations. It looks like the system is meant to run end to end (with ASR and TTS integrated into the platform) but apparently also offers an option to just run dialogue management with text input and output.  Grammars must be written to specify desired dialogue behavior.
 
